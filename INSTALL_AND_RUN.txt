@@ -1,0 +1,275 @@
+================================
+STUDENT IDENTITY BLOCKCHAIN
+INSTALLATION AND SETUP GUIDE
+================================
+
+IMPORTANT: Follow these steps IN ORDER!
+
+================================
+STEP 1: Install Node.js
+================================
+
+1. Download Node.js from: https://nodejs.org/
+2. Install the LTS version
+3. Verify installation:
+   Open PowerShell and run:
+   node --version
+   npm --version
+
+   (You should see version numbers)
+
+================================
+STEP 2: Install Dependencies
+================================
+
+1. Open PowerShell
+
+2. Navigate to project folder:
+   cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+
+3. Run:
+   npm install
+
+   This will take 3-5 minutes. Wait for it to complete.
+
+   If you see any warnings, that's OK. Just make sure it says "added X packages"
+
+================================
+STEP 3: Create .env.local File
+================================
+
+1. In the project folder, create a new file named: .env.local
+
+2. Add this content:
+
+NEXT_PUBLIC_PROJECT_ID=demo-project-id
+NEXT_PUBLIC_CONTRACT_ADDRESS=0x5FbDB2315678afecb367f032d93F642f64180aa3
+NEXT_PUBLIC_IPFS_GATEWAY=https://ipfs.io/ipfs/
+
+3. Save the file
+
+================================
+STEP 4: Start Local Blockchain
+================================
+
+1. Open a NEW PowerShell window (keep it separate)
+
+2. Navigate to project:
+   cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+
+3. Run:
+   npm run node
+
+4. You'll see output with test accounts and private keys
+
+5. KEEP THIS WINDOW OPEN! Don't close it.
+
+================================
+STEP 5: Deploy Smart Contract
+================================
+
+1. Open ANOTHER NEW PowerShell window
+
+2. Navigate to project:
+   cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+
+3. Compile contracts:
+   npm run compile
+
+4. Deploy:
+   npm run deploy
+
+5. You'll see output like:
+   "StudentIdentity deployed to: 0x..."
+
+6. COPY the contract address (the 0x... part)
+
+7. Edit .env.local and update the CONTRACT_ADDRESS with your copied address
+
+================================
+STEP 6: Start Web Application
+================================
+
+1. Open ANOTHER NEW PowerShell window (3rd window)
+
+2. Navigate to project:
+   cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+
+3. Run:
+   npm run dev
+
+4. You'll see:
+   "Local: http://localhost:3000"
+
+5. Open your browser and go to:
+   http://localhost:3000
+
+================================
+STEP 7: Install MetaMask
+================================
+
+1. Install MetaMask browser extension:
+   Chrome: https://chrome.google.com/webstore (search "MetaMask")
+   Edge: Same Chrome Web Store
+   Firefox: https://addons.mozilla.org/firefox/
+
+2. Create a new wallet (or import existing)
+
+================================
+STEP 8: Configure MetaMask
+================================
+
+1. Click MetaMask extension icon
+
+2. Click network dropdown (shows "Ethereum Mainnet")
+
+3. Click "Add Network" → "Add a network manually"
+
+4. Fill in:
+   Network Name: Localhost 8545
+   New RPC URL: http://127.0.0.1:8545
+   Chain ID: 31337
+   Currency Symbol: ETH
+
+5. Click "Save"
+
+6. Switch to "Localhost 8545" network
+
+================================
+STEP 9: Import Test Account
+================================
+
+1. Go back to PowerShell Window #1 (blockchain)
+
+2. Find "Account #0" in the output
+
+3. Copy the "Private Key" (looks like 0xac0974...)
+
+4. In MetaMask:
+   - Click account icon (top right)
+   - Click "Import Account"
+   - Paste the private key
+   - Click "Import"
+
+5. You now have 10,000 test ETH!
+
+================================
+STEP 10: Use the Application
+================================
+
+1. In your browser at http://localhost:3000
+
+2. Click "Connect Wallet" button
+
+3. Approve the connection in MetaMask
+
+4. Fill in the student registration form:
+   - Name: Your Name
+   - Email: your@email.com
+   - Institution: Test University
+   - Student ID: STU001
+   - Upload any file
+
+5. Click "Register Student"
+
+6. Approve the transaction in MetaMask
+
+7. Wait a few seconds for confirmation
+
+8. You'll see "Registration Successful!"
+
+================================
+YOU'RE DONE! 🎉
+================================
+
+Your blockchain application is now running!
+
+================================
+WINDOWS YOU SHOULD HAVE OPEN:
+================================
+
+PowerShell Window #1: npm run node (blockchain)
+PowerShell Window #2: Available for commands
+PowerShell Window #3: npm run dev (web app)
+Browser: http://localhost:3000
+
+================================
+TO STOP EVERYTHING:
+================================
+
+1. In PowerShell windows, press Ctrl+C
+2. Close browser tabs
+3. Close PowerShell windows
+
+================================
+TO RESTART:
+================================
+
+1. Open PowerShell
+2. Run: npm run node (keep open)
+3. Open another PowerShell
+4. Run: npm run dev
+5. Go to http://localhost:3000
+
+No need to redeploy the contract!
+
+================================
+TROUBLESHOOTING:
+================================
+
+Problem: "npm: command not found"
+Solution: Install Node.js from nodejs.org
+
+Problem: "Cannot find module"
+Solution: Run: npm install
+
+Problem: Port 3000 is in use
+Solution: Close other apps or run: npm run dev -- -p 3001
+
+Problem: MetaMask won't connect
+Solution: 
+  - Make sure you're on "Localhost 8545" network
+  - Refresh browser page
+  - Try resetting MetaMask account (Settings → Advanced → Reset Account)
+
+Problem: Transaction fails
+Solution:
+  - Check you have ETH in your account
+  - Reset MetaMask account
+  - Restart blockchain (Window #1)
+
+Problem: "Invalid contract address"
+Solution:
+  - Check .env.local has correct contract address
+  - Restart dev server (npm run dev)
+
+Problem: Nothing happens when clicking buttons
+Solution:
+  - Check browser console (F12) for errors
+  - Make sure blockchain is running (Window #1)
+  - Make sure you're connected to localhost network in MetaMask
+
+================================
+NEXT STEPS:
+================================
+
+1. Register multiple students using different accounts
+2. Add yourself as a verifier (see README.md)
+3. Test the verification process
+4. Read DEPLOYMENT_GUIDE.md to deploy to testnet
+5. Customize the application (see CONTRIBUTING.md)
+
+================================
+NEED HELP?
+================================
+
+1. Check README.md for detailed documentation
+2. Check SETUP_INSTRUCTIONS.txt for Windows guide
+3. Check browser console (F12) for errors
+4. Check PowerShell windows for error messages
+
+================================
+
+Made with ❤️ for secure student identity verification
+
+================================

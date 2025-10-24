@@ -1,0 +1,85 @@
+=========================================
+SIMPLEST WAY TO INSTALL AND RUN
+=========================================
+
+STEP 1: Install Dependencies
+-----------------------------
+
+Open Command Prompt (NOT PowerShell):
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+
+Then run these commands:
+cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+npm install --legacy-peer-deps
+
+Wait for installation to complete (3-5 minutes).
+
+ALL TYPESCRIPT ERRORS WILL DISAPPEAR AFTER THIS!
+
+=========================================
+STEP 2: Create .env.local
+-----------------------------
+
+Create a new file named .env.local in the project folder.
+Copy and paste this content:
+
+NEXT_PUBLIC_PROJECT_ID=demo-project-id
+NEXT_PUBLIC_CONTRACT_ADDRESS=0x5FbDB2315678afecb367f032d93F642f64180aa3
+NEXT_PUBLIC_IPFS_GATEWAY=https://ipfs.io/ipfs/
+
+Save the file.
+
+=========================================
+STEP 3: Start Everything
+-----------------------------
+
+Open 3 Command Prompt windows:
+
+Window 1 - Blockchain:
+cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+npm run node
+
+Window 2 - Deploy (first time only):
+cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+npm run compile
+npm run deploy
+(Copy the contract address and update .env.local)
+
+Window 3 - Web App:
+cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+npm run dev
+
+Open browser: http://localhost:3000
+
+=========================================
+ALTERNATIVE: Use Batch Files
+-----------------------------
+
+After Step 1 (npm install), just double-click:
+1. START_BLOCKCHAIN.bat
+2. DEPLOY_CONTRACT.bat  
+3. START_APP.bat
+
+=========================================
+QUICK AUTOMATED SETUP
+-----------------------------
+
+Double-click: RUN_EVERYTHING.bat
+
+This will do Steps 1 and 2 automatically!
+
+Then just start the blockchain and app.
+
+=========================================
+WHY YOU SEE ERRORS IN IDE
+-----------------------------
+
+The errors are because node_modules folder doesn't exist yet.
+
+After running "npm install", ALL errors will vanish!
+
+This is 100% normal before installation.
+
+=========================================

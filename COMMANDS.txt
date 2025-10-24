@@ -1,0 +1,330 @@
+==========================================
+COMPLETE COMMAND REFERENCE
+==========================================
+
+📁 PROJECT LOCATION:
+C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project
+
+==========================================
+🚀 FIRST TIME SETUP
+==========================================
+
+Step 1: Install Dependencies
+-----------------------------
+npm install
+
+(This fixes all "Cannot find module" errors!)
+
+Step 2: Create .env.local
+--------------------------
+Create file: .env.local
+Content:
+NEXT_PUBLIC_PROJECT_ID=demo-project-id
+NEXT_PUBLIC_CONTRACT_ADDRESS=0x5FbDB2315678afecb367f032d93F642f64180aa3
+NEXT_PUBLIC_IPFS_GATEWAY=https://ipfs.io/ipfs/
+
+==========================================
+💻 RUNNING THE APPLICATION
+==========================================
+
+You need 3 PowerShell windows:
+
+Window 1 - Blockchain:
+----------------------
+npm run node
+
+Window 2 - Deploy (first time only):
+------------------------------------
+npm run compile
+npm run deploy
+
+Window 3 - Web App:
+-------------------
+npm run dev
+
+Then open: http://localhost:3000
+
+==========================================
+📝 ALL AVAILABLE COMMANDS
+==========================================
+
+Development:
+------------
+npm run dev          → Start Next.js development server
+npm run build        → Build for production
+npm run start        → Start production server
+npm run lint         → Run ESLint
+
+Blockchain:
+-----------
+npm run node         → Start local Hardhat blockchain
+npm run compile      → Compile smart contracts
+npm run deploy       → Deploy contracts to local network
+npm run deploy:sepolia  → Deploy to Sepolia testnet
+npm run test         → Run smart contract tests
+
+==========================================
+🛠️ COMMON TASKS
+==========================================
+
+Task: Start Everything
+----------------------
+# Terminal 1
+npm run node
+
+# Terminal 2  
+npm run dev
+
+# Browser
+http://localhost:3000
+
+Task: Deploy Contract
+---------------------
+npm run compile
+npm run deploy
+# Copy the address and update .env.local
+
+Task: Add Verifier
+------------------
+npx hardhat run scripts/addVerifier.js --network localhost
+
+Task: Run Tests
+---------------
+npm test
+
+Task: Check for Errors
+---------------------
+npm run lint
+
+==========================================
+🔧 TROUBLESHOOTING COMMANDS
+==========================================
+
+Problem: Dependencies Issue
+---------------------------
+rm -r node_modules
+npm install
+
+Problem: Build Cache
+--------------------
+rm -r .next
+npm run dev
+
+Problem: Port Already in Use
+----------------------------
+# Use different port
+npm run dev -- -p 3001
+
+Problem: Contract Not Working
+-----------------------------
+# Redeploy
+npm run deploy
+# Update address in .env.local
+
+==========================================
+📦 PACKAGE MANAGEMENT
+==========================================
+
+Install New Package:
+-------------------
+npm install package-name
+
+Remove Package:
+---------------
+npm uninstall package-name
+
+Update All Packages:
+--------------------
+npm update
+
+Check for Updates:
+------------------
+npm outdated
+
+==========================================
+🧪 TESTING COMMANDS
+==========================================
+
+Run All Tests:
+--------------
+npm test
+
+Run Specific Test:
+------------------
+npx hardhat test test/StudentIdentity.test.js
+
+Run with Gas Reporter:
+---------------------
+REPORT_GAS=true npm test
+
+Run with Coverage:
+------------------
+npx hardhat coverage
+
+==========================================
+📊 HARDHAT COMMANDS
+==========================================
+
+Compile:
+--------
+npx hardhat compile
+
+Deploy:
+-------
+npx hardhat run scripts/deploy.js --network localhost
+npx hardhat run scripts/deploy.js --network sepolia
+
+Console:
+--------
+npx hardhat console --network localhost
+
+Clean:
+------
+npx hardhat clean
+
+Node Info:
+----------
+npx hardhat node
+
+==========================================
+🌐 NETWORK COMMANDS
+==========================================
+
+Deploy to Localhost:
+-------------------
+npx hardhat run scripts/deploy.js --network localhost
+
+Deploy to Sepolia:
+------------------
+npx hardhat run scripts/deploy.js --network sepolia
+
+Verify on Etherscan:
+-------------------
+npx hardhat verify --network sepolia CONTRACT_ADDRESS
+
+==========================================
+📱 FRONTEND COMMANDS
+==========================================
+
+Development:
+------------
+npm run dev
+
+Production Build:
+-----------------
+npm run build
+npm run start
+
+Lint Fix:
+---------
+npm run lint -- --fix
+
+Type Check:
+-----------
+npx tsc --noEmit
+
+==========================================
+🔑 METAMASK SETUP
+==========================================
+
+Network Configuration:
+---------------------
+Network Name: Localhost 8545
+RPC URL: http://127.0.0.1:8545
+Chain ID: 31337
+Currency: ETH
+
+Import Account:
+---------------
+1. Get private key from "npm run node" output
+2. MetaMask → Import Account
+3. Paste private key
+
+==========================================
+📚 HELPFUL COMMANDS
+==========================================
+
+Check Node Version:
+-------------------
+node --version
+
+Check npm Version:
+------------------
+npm --version
+
+Check Hardhat Version:
+----------------------
+npx hardhat --version
+
+List All Scripts:
+-----------------
+npm run
+
+View Package Info:
+------------------
+npm info package-name
+
+==========================================
+🚨 EMERGENCY COMMANDS
+==========================================
+
+Kill All Node Processes:
+-----------------------
+# PowerShell
+Get-Process node | Stop-Process
+
+Reset Everything:
+-----------------
+rm -r node_modules
+rm -r .next
+npm install
+
+Restart Hardhat Node:
+--------------------
+# Ctrl+C in blockchain window
+npm run node
+
+==========================================
+💡 TIPS
+==========================================
+
+1. Always run "npm run node" first
+2. Keep blockchain window open
+3. Redeploy if you change contract
+4. Reset MetaMask if transactions fail
+5. Check .env.local has correct address
+
+==========================================
+📖 DOCUMENTATION FILES
+==========================================
+
+FIX_ERRORS.md          → How to fix all errors
+INSTALL_AND_RUN.txt    → Complete installation guide
+QUICK_START.md         → 5-minute quick start
+README.md              → Full documentation
+DEPLOYMENT_GUIDE.md    → Production deployment
+SETUP_INSTRUCTIONS.txt → Windows setup guide
+
+==========================================
+🎯 QUICK REFERENCE
+==========================================
+
+To Start:
+  npm run node     (window 1)
+  npm run dev      (window 2)
+
+To Deploy:
+  npm run compile
+  npm run deploy
+
+To Test:
+  npm test
+
+To Add Verifier:
+  npx hardhat run scripts/addVerifier.js --network localhost
+
+==========================================
+
+Save this file for quick reference!
+
+==========================================

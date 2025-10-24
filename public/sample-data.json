@@ -1,0 +1,97 @@
+{
+  "sampleStudents": [
+    {
+      "name": "Alice Johnson",
+      "email": "alice.johnson@mit.edu",
+      "institution": "Massachusetts Institute of Technology",
+      "studentId": "MIT2024001",
+      "program": "Computer Science",
+      "year": "Senior"
+    },
+    {
+      "name": "Bob Smith",
+      "email": "bob.smith@stanford.edu",
+      "institution": "Stanford University",
+      "studentId": "STAN2023456",
+      "program": "Electrical Engineering",
+      "year": "Junior"
+    },
+    {
+      "name": "Carol Davis",
+      "email": "carol.davis@harvard.edu",
+      "institution": "Harvard University",
+      "studentId": "HRV2024789",
+      "program": "Business Administration",
+      "year": "Sophomore"
+    },
+    {
+      "name": "David Lee",
+      "email": "david.lee@berkeley.edu",
+      "institution": "UC Berkeley",
+      "studentId": "UCB2023012",
+      "program": "Data Science",
+      "year": "Senior"
+    },
+    {
+      "name": "Emma Wilson",
+      "email": "emma.wilson@oxford.ac.uk",
+      "institution": "University of Oxford",
+      "studentId": "OXF2024345",
+      "program": "Mathematics",
+      "year": "Junior"
+    }
+  ],
+  "sampleVerifiers": [
+    {
+      "institutionName": "Massachusetts Institute of Technology",
+      "address": "77 Massachusetts Ave, Cambridge, MA 02139",
+      "country": "United States",
+      "type": "University"
+    },
+    {
+      "institutionName": "Stanford University",
+      "address": "450 Serra Mall, Stanford, CA 94305",
+      "country": "United States",
+      "type": "University"
+    },
+    {
+      "institutionName": "Harvard University",
+      "address": "Cambridge, MA 02138",
+      "country": "United States",
+      "type": "University"
+    },
+    {
+      "institutionName": "University of Oxford",
+      "address": "Oxford OX1 2JD, United Kingdom",
+      "country": "United Kingdom",
+      "type": "University"
+    },
+    {
+      "institutionName": "National Verification Bureau",
+      "address": "Government Building, Capital City",
+      "country": "International",
+      "type": "Government Agency"
+    }
+  ],
+  "documentTypes": [
+    "Student ID Card",
+    "Transcript",
+    "Enrollment Certificate",
+    "Degree Certificate",
+    "Birth Certificate",
+    "Passport",
+    "National ID"
+  ],
+  "institutions": [
+    "Massachusetts Institute of Technology",
+    "Stanford University",
+    "Harvard University",
+    "University of Oxford",
+    "University of Cambridge",
+    "UC Berkeley",
+    "California Institute of Technology",
+    "Princeton University",
+    "Yale University",
+    "Columbia University"
+  ]
+}

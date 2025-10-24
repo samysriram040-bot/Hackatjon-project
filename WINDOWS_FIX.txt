@@ -1,0 +1,79 @@
+==========================================
+WINDOWS POWERSHELL FIX
+==========================================
+
+If you see error: "running scripts is disabled on this system"
+
+You have TWO options:
+
+==========================================
+OPTION 1: Use Command Prompt (EASIER)
+==========================================
+
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+4. Run:
+   cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+5. Then run:
+   npm install
+
+This works immediately!
+
+==========================================
+OPTION 2: Fix PowerShell (For Advanced Users)
+==========================================
+
+1. Right-click PowerShell
+2. Select "Run as Administrator"
+3. Run this command:
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+4. Type: Y (Yes)
+5. Close and reopen PowerShell
+6. Now npm commands will work
+
+==========================================
+RECOMMENDED: Use Command Prompt
+==========================================
+
+For this project, use Command Prompt instead of PowerShell:
+
+All commands work the same:
+- npm install
+- npm run node
+- npm run compile
+- npm run deploy
+- npm run dev
+
+==========================================
+QUICK START WITH CMD
+==========================================
+
+1. Open Command Prompt (cmd)
+
+2. Navigate to project:
+   cd "C:\Users\SATHISH E\OneDrive\Documents\New folder\CascadeProjects\windsurf-project"
+
+3. Install dependencies:
+   npm install
+
+4. Start blockchain (keep window open):
+   npm run node
+
+5. Open NEW cmd window and run:
+   npm run compile
+   npm run deploy
+
+6. Open ANOTHER NEW cmd window and run:
+   npm run dev
+
+7. Open browser:
+   http://localhost:3000
+
+==========================================
+THAT'S IT!
+==========================================
+
+Use Command Prompt and everything will work!
+
+==========================================

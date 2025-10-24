@@ -1,0 +1,166 @@
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║    STUDENT IDENTITY BLOCKCHAIN                          ║
+║    QUICK START GUIDE                                     ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+
+
+HOW TO START THE APPLICATION
+═════════════════════════════════════════════════════════
+
+1. Double-click:  START.bat
+
+2. Wait for setup to complete (5-10 minutes first time)
+
+3. Browser opens automatically at:
+   
+   ► http://localhost:3000 ◄
+
+
+That's it! Everything is automatic.
+
+
+WHAT YOU'LL SEE
+═════════════════════════════════════════════════════════
+
+Two windows will open:
+
+  Window 1: "Blockchain Server"
+            Keep this window open!
+            Shows blockchain logs.
+
+  Window 2: "START.bat" 
+            Shows the web application.
+            Your browser opens automatically.
+
+
+YOUR APPLICATION LINK
+═════════════════════════════════════════════════════════
+
+After startup completes, visit:
+
+   http://localhost:3000
+
+
+SETUP METAMASK (First Time Only)
+═════════════════════════════════════════════════════════
+
+1. Install MetaMask browser extension
+
+2. Add Local Network:
+   - Network Name:  Localhost 8545
+   - RPC URL:       http://127.0.0.1:8545
+   - Chain ID:      31337
+   - Currency:      ETH
+
+3. Import Test Account:
+   - Look at "Blockchain Server" window
+   - Find "Account #0" with private key
+   - Copy the private key (starts with 0xac09...)
+   - MetaMask → Import Account → Paste
+   - You now have 10,000 test ETH!
+
+
+HOW TO USE THE APP
+═════════════════════════════════════════════════════════
+
+Register as Student:
+  1. Fill in your information
+  2. Upload any document
+  3. Click "Register Student"
+  4. Approve transaction in MetaMask
+  5. Done!
+
+Verify Students:
+  1. Need verifier privileges first
+  2. Search student by wallet address
+  3. Review their information
+  4. Click "Verify Student"
+
+
+TO STOP THE APPLICATION
+═════════════════════════════════════════════════════════
+
+Close both windows:
+  1. Close "Blockchain Server" window
+  2. Close "START.bat" window (or press CTRL+C)
+
+
+TO RESTART
+═════════════════════════════════════════════════════════
+
+Just double-click START.bat again!
+
+Next time it only takes 30 seconds (no installation needed).
+
+
+TROUBLESHOOTING
+═════════════════════════════════════════════════════════
+
+Problem: Port 3000 already in use
+Fix:     Close other applications using port 3000
+         Or change port in package.json
+
+Problem: MetaMask won't connect
+Fix:     1. Make sure you added Localhost network
+         2. Check you're on "Localhost 8545"
+         3. Try resetting MetaMask account
+
+Problem: "npm" not found
+Fix:     Install Node.js from https://nodejs.org
+
+Problem: Nothing happens
+Fix:     Right-click START.bat
+         Select "Run as Administrator"
+
+
+ALL TYPESCRIPT ERRORS WILL DISAPPEAR
+═════════════════════════════════════════════════════════
+
+After the first installation completes, all the red
+errors in your code editor will automatically disappear!
+
+This is normal - they only show because packages aren't
+installed yet.
+
+
+FILES CREATED AFTER FIRST RUN
+═════════════════════════════════════════════════════════
+
+✓ node_modules/     - All dependencies
+✓ .env.local        - Configuration
+✓ artifacts/        - Compiled contracts
+✓ cache/            - Build cache
+✓ deployments/      - Contract addresses
+
+
+NEXT STEPS
+═════════════════════════════════════════════════════════
+
+1. Run the app:      Double-click START.bat
+2. Setup MetaMask:   Follow guide above
+3. Test features:    Register & verify students
+4. Customize:        Modify files in app/ and components/
+5. Deploy online:    See DEPLOYMENT_GUIDE.md
+
+
+SUPPORT & DOCUMENTATION
+═════════════════════════════════════════════════════════
+
+- Full documentation:  README.md
+- Deployment guide:    DEPLOYMENT_GUIDE.md
+- Command reference:   COMMANDS.txt
+
+
+YOUR APP IS READY!
+═════════════════════════════════════════════════════════
+
+Just double-click: START.bat
+
+Your app: http://localhost:3000
+
+Enjoy! 🚀
+
+
+═════════════════════════════════════════════════════════
